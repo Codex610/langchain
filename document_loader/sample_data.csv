@@ -1,0 +1,21 @@
+employee_id,name,department,role,salary,join_date,city,performance_score,projects_completed,is_remote
+1001,Alice Thompson,Engineering,Senior Developer,95000,2019-03-15,Mumbai,4.8,23,true
+1002,Raj Patel,Marketing,Marketing Manager,78000,2020-07-01,Delhi,4.5,15,false
+1003,Priya Sharma,Data Science,ML Engineer,102000,2021-01-20,Bangalore,4.9,18,true
+1004,Carlos Mendes,Engineering,Junior Developer,62000,2022-05-10,Hyderabad,3.9,8,false
+1005,Fatima Al-Rashid,HR,HR Specialist,67000,2018-11-30,Chennai,4.2,11,false
+1006,James O'Brien,Finance,Financial Analyst,84000,2020-03-22,Pune,4.6,20,true
+1007,Meera Nair,Engineering,DevOps Engineer,89000,2019-08-14,Kolkata,4.7,25,true
+1008,Liu Wei,Product,Product Manager,97000,2017-06-05,Ahmedabad,4.3,30,false
+1009,Sofia Petrova,Data Science,Data Analyst,75000,2021-09-09,Jaipur,4.1,12,true
+1010,Arjun Reddy,Engineering,Full Stack Developer,88000,2020-12-01,Lucknow,4.6,19,true
+1011,Amara Osei,Design,UI/UX Designer,72000,2022-02-14,Surat,4.4,14,false
+1012,Daniel Kim,Marketing,SEO Specialist,61000,2023-01-18,Nagpur,3.8,6,true
+1013,Neha Gupta,Finance,Accountant,65000,2018-04-25,Indore,4.0,9,false
+1014,Samuel Brooks,Engineering,Backend Developer,91000,2019-10-07,Bhopal,4.8,22,true
+1015,Yuki Tanaka,Product,Product Analyst,77000,2021-07-30,Patna,4.2,13,true
+1016,Kavya Iyer,HR,Recruiter,58000,2022-08-16,Vadodara,4.1,7,false
+1017,Ethan Williams,Engineering,Cloud Architect,110000,2016-12-12,Coimbatore,4.9,35,true
+1018,Pooja Verma,Data Science,BI Developer,82000,2020-05-28,Visakhapatnam,4.5,16,false
+1019,Marcus Johnson,Design,Graphic Designer,63000,2021-11-03,Rajkot,3.7,10,false
+1020,Isha Kapoor,Engineering,QA Engineer,70000,2019-06-19,Meerut,4.3,17,true
